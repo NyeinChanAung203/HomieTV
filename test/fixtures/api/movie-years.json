@@ -1,0 +1,366 @@
+{
+  "success": true,
+  "data": [
+    {
+      "year": "2026",
+      "movies_count": 2065
+    },
+    {
+      "year": "2025",
+      "movies_count": 2560
+    },
+    {
+      "year": "2024",
+      "movies_count": 510
+    },
+    {
+      "year": "2023",
+      "movies_count": 98
+    },
+    {
+      "year": "2022",
+      "movies_count": 72
+    },
+    {
+      "year": "2021",
+      "movies_count": 55
+    },
+    {
+      "year": "2020",
+      "movies_count": 75
+    },
+    {
+      "year": "2019",
+      "movies_count": 136
+    },
+    {
+      "year": "2018",
+      "movies_count": 115
+    },
+    {
+      "year": "2017",
+      "movies_count": 103
+    },
+    {
+      "year": "2016",
+      "movies_count": 83
+    },
+    {
+      "year": "2015",
+      "movies_count": 88
+    },
+    {
+      "year": "2014",
+      "movies_count": 81
+    },
+    {
+      "year": "2013",
+      "movies_count": 67
+    },
+    {
+      "year": "2012",
+      "movies_count": 63
+    },
+    {
+      "year": "2011",
+      "movies_count": 61
+    },
+    {
+      "year": "2010",
+      "movies_count": 57
+    },
+    {
+      "year": "2009",
+      "movies_count": 68
+    },
+    {
+      "year": "2008",
+      "movies_count": 52
+    },
+    {
+      "year": "2007",
+      "movies_count": 61
+    },
+    {
+      "year": "2006",
+      "movies_count": 81
+    },
+    {
+      "year": "2005",
+      "movies_count": 55
+    },
+    {
+      "year": "2004",
+      "movies_count": 40
+    },
+    {
+      "year": "2003",
+      "movies_count": 39
+    },
+    {
+      "year": "2002",
+      "movies_count": 28
+    },
+    {
+      "year": "2001",
+      "movies_count": 33
+    },
+    {
+      "year": "2000",
+      "movies_count": 20
+    },
+    {
+      "year": "1999",
+      "movies_count": 25
+    },
+    {
+      "year": "1998",
+      "movies_count": 35
+    },
+    {
+      "year": "1997",
+      "movies_count": 45
+    },
+    {
+      "year": "1996",
+      "movies_count": 16
+    },
+    {
+      "year": "1995",
+      "movies_count": 26
+    },
+    {
+      "year": "1994",
+      "movies_count": 24
+    },
+    {
+      "year": "1993",
+      "movies_count": 19
+    },
+    {
+      "year": "1992",
+      "movies_count": 21
+    },
+    {
+      "year": "1991",
+      "movies_count": 31
+    },
+    {
+      "year": "1990",
+      "movies_count": 15
+    },
+    {
+      "year": "1989",
+      "movies_count": 20
+    },
+    {
+      "year": "1988",
+      "movies_count": 18
+    },
+    {
+      "year": "1987",
+      "movies_count": 21
+    },
+    {
+      "year": "1986",
+      "movies_count": 20
+    },
+    {
+      "year": "1985",
+      "movies_count": 15
+    },
+    {
+      "year": "1984",
+      "movies_count": 12
+    },
+    {
+      "year": "1983",
+      "movies_count": 10
+    },
+    {
+      "year": "1982",
+      "movies_count": 13
+    },
+    {
+      "year": "1981",
+      "movies_count": 14
+    },
+    {
+      "year": "1980",
+      "movies_count": 9
+    },
+    {
+      "year": "1979",
+      "movies_count": 11
+    },
+    {
+      "year": "1978",
+      "movies_count": 9
+    },
+    {
+      "year": "1977",
+      "movies_count": 5
+    },
+    {
+      "year": "1976",
+      "movies_count": 7
+    },
+    {
+      "year": "1975",
+      "movies_count": 8
+    },
+    {
+      "year": "1974",
+      "movies_count": 9
+    },
+    {
+      "year": "1973",
+      "movies_count": 9
+    },
+    {
+      "year": "1972",
+      "movies_count": 6
+    },
+    {
+      "year": "1971",
+      "movies_count": 11
+    },
+    {
+      "year": "1970",
+      "movies_count": 9
+    },
+    {
+      "year": "1969",
+      "movies_count": 6
+    },
+    {
+      "year": "1968",
+      "movies_count": 4
+    },
+    {
+      "year": "1967",
+      "movies_count": 4
+    },
+    {
+      "year": "1966",
+      "movies_count": 5
+    },
+    {
+      "year": "1965",
+      "movies_count": 4
+    },
+    {
+      "year": "1964",
+      "movies_count": 5
+    },
+    {
+      "year": "1963",
+      "movies_count": 3
+    },
+    {
+      "year": "1962",
+      "movies_count": 10
+    },
+    {
+      "year": "1961",
+      "movies_count": 4
+    },
+    {
+      "year": "1960",
+      "movies_count": 5
+    },
+    {
+      "year": "1959",
+      "movies_count": 3
+    },
+    {
+      "year": "1958",
+      "movies_count": 1
+    },
+    {
+      "year": "1957",
+      "movies_count": 4
+    },
+    {
+      "year": "1956",
+      "movies_count": 3
+    },
+    {
+      "year": "1955",
+      "movies_count": 7
+    },
+    {
+      "year": "1954",
+      "movies_count": 5
+    },
+    {
+      "year": "1953",
+      "movies_count": 4
+    },
+    {
+      "year": "1952",
+      "movies_count": 2
+    },
+    {
+      "year": "1951",
+      "movies_count": 4
+    },
+    {
+      "year": "1950",
+      "movies_count": 7
+    },
+    {
+      "year": "1949",
+      "movies_count": 3
+    },
+    {
+      "year": "1948",
+      "movies_count": 3
+    },
+    {
+      "year": "1947",
+      "movies_count": 3
+    },
+    {
+      "year": "1946",
+      "movies_count": 3
+    },
+    {
+      "year": "1945",
+      "movies_count": 2
+    },
+    {
+      "year": "1944",
+      "movies_count": 6
+    },
+    {
+      "year": "1941",
+      "movies_count": 2
+    },
+    {
+      "year": "1940",
+      "movies_count": 3
+    },
+    {
+      "year": "1938",
+      "movies_count": 1
+    },
+    {
+      "year": "1937",
+      "movies_count": 1
+    },
+    {
+      "year": "1935",
+      "movies_count": 2
+    },
+    {
+      "year": "1934",
+      "movies_count": 1
+    },
+    {
+      "year": "1922",
+      "movies_count": 1
+    }
+  ],
+  "message": "Movie Years All"
+}

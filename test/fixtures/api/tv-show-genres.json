@@ -1,0 +1,81 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "name": "Action & Adventure",
+      "tv_shows_count": 220
+    },
+    {
+      "id": 2,
+      "name": "Animation",
+      "tv_shows_count": 88
+    },
+    {
+      "id": 3,
+      "name": "Comedy",
+      "tv_shows_count": 321
+    },
+    {
+      "id": 4,
+      "name": "Crime",
+      "tv_shows_count": 276
+    },
+    {
+      "id": 5,
+      "name": "Documentary",
+      "tv_shows_count": 14
+    },
+    {
+      "id": 6,
+      "name": "Drama",
+      "tv_shows_count": 1162
+    },
+    {
+      "id": 7,
+      "name": "Family",
+      "tv_shows_count": 40
+    },
+    {
+      "id": 8,
+      "name": "Kids",
+      "tv_shows_count": 3
+    },
+    {
+      "id": 9,
+      "name": "Mystery",
+      "tv_shows_count": 291
+    },
+    {
+      "id": 11,
+      "name": "Reality",
+      "tv_shows_count": 66
+    },
+    {
+      "id": 12,
+      "name": "Sci-Fi & Fantasy",
+      "tv_shows_count": 235
+    },
+    {
+      "id": 13,
+      "name": "Soap",
+      "tv_shows_count": 4
+    },
+    {
+      "id": 14,
+      "name": "Talk",
+      "tv_shows_count": 6
+    },
+    {
+      "id": 15,
+      "name": "War & Politics",
+      "tv_shows_count": 24
+    },
+    {
+      "id": 16,
+      "name": "Western",
+      "tv_shows_count": 6
+    }
+  ],
+  "message": "TV Show Genres All"
+}

@@ -1,0 +1,572 @@
+{
+  "success": true,
+  "message": "TV Shows All",
+  "data": [
+    {
+      "id": 5440,
+      "title": "True Love in Disguise",
+      "slug": "true-love-in-disguise-qg7lt8d2",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-17/yCzSqgdbywVeSYTkv3Q1frb5jMC.jpg",
+      "rating": "9.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 9,
+          "tmdb_genre_id": 9648,
+          "name": "Mystery"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5430,
+      "title": "Radiant Will",
+      "slug": "radiant-will-9kgmswxt",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-10/16-33-51-YAEYXd_4f.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5433,
+      "title": "Fire Investigator",
+      "slug": "fire-investigator-sfssiok9",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-11/iLzdtqUYauifq7S8Lgj0pRklnSX.jpg",
+      "rating": "8.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 9,
+          "tmdb_genre_id": 9648,
+          "name": "Mystery"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5443,
+      "title": "Let's Leave Na-w",
+      "slug": "lets-leave-na-w-gsnttug9",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-19/06-25-00-1.JPG",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 11,
+          "tmdb_genre_id": 10764,
+          "name": "Reality"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5078,
+      "title": "Family Register",
+      "slug": "family-register-8exh4vpd",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-07-07/l1EoUpPABU7aqr6K2vt40ac0v7B.jpg",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 7,
+          "tmdb_genre_id": 10751,
+          "name": "Family"
+        }
+      ],
+      "seasons": 4,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5266,
+      "title": "Mission: Mompossible",
+      "slug": "mission-mompossible-ncdmcncj",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-09-28/19-02-16-1.jpg",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 7,
+          "tmdb_genre_id": 10751,
+          "name": "Family"
+        }
+      ],
+      "seasons": 2,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5421,
+      "title": "Club Friday Love Status: Love Hate Relationship",
+      "slug": "club-friday-love-status-love-hate-relationship-pt3epjpf",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-05/11-44-57-Club-Friday-Love-Status-Love-Hate-Relationship-(2026).jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5341,
+      "title": "Lovers & Gangsters",
+      "slug": "lovers-gangsters-pd2djksj",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-10-30/e37puAig7GwRAugzblfsvDWP7O7.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 1,
+          "tmdb_genre_id": 10759,
+          "name": "Action & Adventure"
+        },
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5354,
+      "title": "Love Me to Hurt Me",
+      "slug": "love-me-to-hurt-me-qifbmafu",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-11-07/dXfXUANzEpeEMYxjodCvWo9qZ0l.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5446,
+      "title": "The Outlaws: Blood Oath",
+      "slug": "the-outlaws-blood-oath-lys9zumk",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-18/lv3cJkjZ4n6VuCs6f8PuooJsPds.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 1,
+          "tmdb_genre_id": 10759,
+          "name": "Action & Adventure"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5329,
+      "title": "The Hidden Shadows",
+      "slug": "the-hidden-shadows-oewme1ie",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-10-23/avPxHH8XGyZRznO2y7nSUYUpVGn.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5445,
+      "title": "The Riot",
+      "slug": "the-riot-nptnp3y4",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-18/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+      "rating": "7.5",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5386,
+      "title": "Good Partner Season 2",
+      "slug": "good-partner-nnh2lflg",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-11-20/22-31-57-3.jpg",
+      "rating": "8.5",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5389,
+      "title": "Love @ Fifty First Bite",
+      "slug": "love-at-fifty-first-bite-n9djwpjl",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-11-21/c8xgk7xLWoJNPa98ONhaszNsxA2.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5339,
+      "title": "The Chemistry",
+      "slug": "the-chemistry-i6w0et3a",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-10-30/wq3DXY0ALSHEFdwxwIIrrY1I5Lv.jpg",
+      "rating": "7.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5432,
+      "title": "My Sibling's Romance S2",
+      "slug": "my-siblings-romance-mwelowic",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-11/08-35-11-1.jpg",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 11,
+          "tmdb_genre_id": 10764,
+          "name": "Reality"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5442,
+      "title": "Family Matters Season 2",
+      "slug": "family-matters-wz3wvhzk",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-18/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+      "rating": "8.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 4,
+          "tmdb_genre_id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 9,
+          "tmdb_genre_id": 9648,
+          "name": "Mystery"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5444,
+      "title": "Sentencing",
+      "slug": "sentencing-yjzg1f9n",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-18/t4OXPn833JqUpmOrin4H7M6WD7s.jpg",
+      "rating": "9.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 9,
+          "tmdb_genre_id": 9648,
+          "name": "Mystery"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5406,
+      "title": "The Melody of Love",
+      "slug": "the-melody-of-love-l4ge2hcc",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-11-29/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5438,
+      "title": "Liao Zhai",
+      "slug": "liao-zhai-xcqacyat",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-12-16/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
+      "rating": "9.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "seasons": 1,
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    }
+  ],
+  "links": {
+    "first": "https://admin.homietv.com/fweb/tv-shows?page=1",
+    "last": "https://admin.homietv.com/fweb/tv-shows?page=80",
+    "prev": null,
+    "next": "https://admin.homietv.com/fweb/tv-shows?page=2"
+  },
+  "meta": {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 80,
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=1",
+        "label": "1",
+        "active": true
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=2",
+        "label": "2",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=3",
+        "label": "3",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=4",
+        "label": "4",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=5",
+        "label": "5",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=6",
+        "label": "6",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=7",
+        "label": "7",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=8",
+        "label": "8",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=9",
+        "label": "9",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=10",
+        "label": "10",
+        "active": false
+      },
+      {
+        "url": null,
+        "label": "...",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=79",
+        "label": "79",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=80",
+        "label": "80",
+        "active": false
+      },
+      {
+        "url": "https://admin.homietv.com/fweb/tv-shows?page=2",
+        "label": "Next &raquo;",
+        "active": false
+      }
+    ],
+    "path": "https://admin.homietv.com/fweb/tv-shows",
+    "per_page": 20,
+    "to": 20,
+    "total": 1593
+  }
+}

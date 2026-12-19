@@ -1,0 +1,447 @@
+{
+  "success": true,
+  "data": {
+    "id": 5402,
+    "title": "Beyond the Mask",
+    "slug": "beyond-the-mask-ue018ivr",
+    "year": "2026",
+    "poster": "https://media.homietv.com/file/all-asset-uploads/org_photos/cm-app-media-two/posters/2026-11-27/01-59-03-YAAAZB_4f.jpg",
+    "overview": "\"ဇာတ်ရုပ်လွှာနောက်ကွယ်\"\r\n=================\r\n\r\nကလျာဟာ မယ်သီတာ ဇာတ်ရုပ်ကို ပါဝင်ကပြဖျော်ဖြေခွင့်ရဖို့ အိပ်မက်မက်ထားသူတစ်ဦးပေါ့ ဒါပေမယ့် သူမရဲ့ရုပ်ရည်သွင်ပြင်ကြောင့် မယ်သီတာအစား ရာမမင်းသားဇာတ်ရုပ်မှာ သရုပ်ဆောင်လိုက်ရတယ်\r\n\r\nဘီလူးကြီး ဒဿဂီရိနေရာမှာ သရုပ်ဆောင်ရတဲ့ ရမ်ဟာဆိုရင် ကျောင်းရဲ့ ပေါ်ပြူလာအဖြစ်ဆုံး ကျောင်းသားဆိုလည်းမမှားပါဘူး\r\n\r\nမယ်သီတာဇာတ်ရုပ်သရုပ်ဆောင်ဖြစ်တဲ့ ကျွန်ကလည်း ကျောင်းမှာ အလှဆုံးသူပေါ့\r\n\r\nကျွန်ဟာ ရမ်ကို စိတ်ဝင်စားပေမယ့်လည်း ရမ်ကတော့ ကလျာကို သဘောကျနေသောအခါ ဒီသုံးပွင့်ဆိုင်ဇာတ်လမ်း ဘယ်လိုအဆုံးသတ်မလဲ\r\n\r\nမမျှော်လင့်ထားသော ကံကြမ္မာအလှည့်အပြောင်းများနှင့် အခက်အခဲပေါင်းများစွာ ကြုံရသည့်တိုင် အရှုံးမပေးတဲ့ ကလျာဟာ သရုပ်ဆောင်စွမ်းရည်နှင့် ဇွဲလုံ့လကို သက်သေပြနိုင်ဖို့ အရာထင်ပါ့မလား \r\n\r\nဒီထိုင်းရိုးရာ ဇာတ်သဘင် အမွေအနှစ်တွေပါတဲ့ ဇာတ်ကားလေးမှာ ဆက်လက်ကြည့်ရှုရအောင်ပါ",
+    "original_title": null,
+    "tmdb_id": null,
+    "imdb_id": null,
+    "release_date": null,
+    "runtime": null,
+    "rating": "0.0",
+    "vote_count": null,
+    "backdrop_path": null,
+    "directors": null,
+    "tagline": null,
+    "tvshow_status": null,
+    "tvshow_type": null,
+    "casts": null,
+    "categories": [
+      {
+        "id": 6,
+        "tmdb_genre_id": 18,
+        "name": "Drama"
+      }
+    ],
+    "tags": [
+      {
+        "id": 11,
+        "name": "Thai Drama"
+      }
+    ],
+    "resolution": null,
+    "views": 1973,
+    "is_adult": 0,
+    "type": "tv-show",
+    "homietv": 1,
+    "ysflix": 0,
+    "is_bookmark": null,
+    "bookmark_id": 0,
+    "shareable_link": null,
+    "zip_download_links": [],
+    "seasons": [
+      {
+        "id": 9739,
+        "name": "Season 1",
+        "is_end": null,
+        "episodes": [
+          {
+            "id": 109788,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 1,
+            "runtime": null,
+            "air_date": "2026-11-27",
+            "tvshow_download_links": [
+              {
+                "id": 95795,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.4 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 95796,
+                "server_name": "Telegram",
+                "url": "https://example.invalid/",
+                "size": "644 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 95797,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "644 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 109848,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 2,
+            "runtime": null,
+            "air_date": "2026-11-28",
+            "tvshow_download_links": [
+              {
+                "id": 96084,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.17 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 96085,
+                "server_name": "Telegram",
+                "url": "https://example.invalid/",
+                "size": "541 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 96086,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "541 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 110044,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 3,
+            "runtime": null,
+            "air_date": "2026-12-04",
+            "tvshow_download_links": [
+              {
+                "id": 97070,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.2 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 97071,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "1.2 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 97072,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "570 Mb",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 97073,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "570 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 110193,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 4,
+            "runtime": null,
+            "air_date": "2026-12-05",
+            "tvshow_download_links": [
+              {
+                "id": 97193,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 97194,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "1 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 97195,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "440 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 97196,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "440 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 110414,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 5,
+            "runtime": null,
+            "air_date": "2026-12-11",
+            "tvshow_download_links": [
+              {
+                "id": 98340,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.1 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 98341,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "1.1 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 98342,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "510 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 98343,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "510 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 110436,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 6,
+            "runtime": null,
+            "air_date": "2026-12-12",
+            "tvshow_download_links": [
+              {
+                "id": 98454,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.2 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 98455,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "1.2 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 98456,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "540 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 98457,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "540 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 110593,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 7,
+            "runtime": null,
+            "air_date": "2026-12-18",
+            "tvshow_download_links": [
+              {
+                "id": 99264,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.4 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 99265,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "1.4 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 99266,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "630 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 99267,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "630 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          },
+          {
+            "id": 110655,
+            "tv_show_id": 5402,
+            "season_id": 9739,
+            "season_number": 16,
+            "season_name": "Season 1",
+            "tmdb_episode_id": null,
+            "name": "",
+            "poster": "https://admin.homietv.com/assets/images/default-episode-thumbnail-2.png",
+            "episode_number": 8,
+            "runtime": null,
+            "air_date": "2026-12-19",
+            "tvshow_download_links": [
+              {
+                "id": 99579,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "1.5 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 99580,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "1.5 GB",
+                "quality": "WEB-DL",
+                "resolution": "1080p",
+                "viewable": "Free"
+              },
+              {
+                "id": 99581,
+                "server_name": "Yoteshin",
+                "url": "https://example.invalid/",
+                "size": "670 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              },
+              {
+                "id": 99582,
+                "server_name": "Megaup",
+                "url": "https://example.invalid/",
+                "size": "670 Mb",
+                "quality": "WEB-DL",
+                "resolution": "720p",
+                "viewable": "Free"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "message": "TV Show Details"
+}

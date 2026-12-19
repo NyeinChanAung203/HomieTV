@@ -1,0 +1,101 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "name": "Action",
+      "movies_count": 1449
+    },
+    {
+      "id": 2,
+      "name": "Adventure",
+      "movies_count": 525
+    },
+    {
+      "id": 3,
+      "name": "Animation",
+      "movies_count": 314
+    },
+    {
+      "id": 4,
+      "name": "Comedy",
+      "movies_count": 2009
+    },
+    {
+      "id": 5,
+      "name": "Crime",
+      "movies_count": 913
+    },
+    {
+      "id": 6,
+      "name": "Documentary",
+      "movies_count": 80
+    },
+    {
+      "id": 7,
+      "name": "Drama",
+      "movies_count": 3387
+    },
+    {
+      "id": 8,
+      "name": "Family",
+      "movies_count": 434
+    },
+    {
+      "id": 9,
+      "name": "Fantasy",
+      "movies_count": 532
+    },
+    {
+      "id": 10,
+      "name": "History",
+      "movies_count": 270
+    },
+    {
+      "id": 11,
+      "name": "Horror",
+      "movies_count": 1276
+    },
+    {
+      "id": 12,
+      "name": "Music",
+      "movies_count": 169
+    },
+    {
+      "id": 13,
+      "name": "Mystery",
+      "movies_count": 633
+    },
+    {
+      "id": 14,
+      "name": "Romance",
+      "movies_count": 1238
+    },
+    {
+      "id": 15,
+      "name": "Science Fiction",
+      "movies_count": 458
+    },
+    {
+      "id": 17,
+      "name": "Thriller",
+      "movies_count": 1885
+    },
+    {
+      "id": 16,
+      "name": "TV Movie",
+      "movies_count": 174
+    },
+    {
+      "id": 18,
+      "name": "War",
+      "movies_count": 154
+    },
+    {
+      "id": 19,
+      "name": "Western",
+      "movies_count": 71
+    }
+  ],
+  "message": "Movie Genres All"
+}

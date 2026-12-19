@@ -1,0 +1,122 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 5443,
+      "title": "Let's Leave Na-w",
+      "slug": "lets-leave-na-w-gsnttug9",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-19/06-25-00-1.JPG",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 11,
+          "tmdb_genre_id": 10764,
+          "name": "Reality"
+        }
+      ],
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5078,
+      "title": "Family Register",
+      "slug": "family-register-8exh4vpd",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-07-07/l1EoUpPABU7aqr6K2vt40ac0v7B.jpg",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 7,
+          "tmdb_genre_id": 10751,
+          "name": "Family"
+        }
+      ],
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5329,
+      "title": "The Hidden Shadows",
+      "slug": "the-hidden-shadows-oewme1ie",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/tv-shows/2026-10-23/avPxHH8XGyZRznO2y7nSUYUpVGn.jpg",
+      "rating": "0.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5386,
+      "title": "Good Partner Season 2",
+      "slug": "good-partner-nnh2lflg",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-11-20/22-31-57-3.jpg",
+      "rating": "8.5",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 6,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 5432,
+      "title": "My Sibling's Romance S2",
+      "slug": "my-siblings-romance-mwelowic",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-11/08-35-11-1.jpg",
+      "rating": "8.9",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 11,
+          "tmdb_genre_id": 10764,
+          "name": "Reality"
+        }
+      ],
+      "type": "tv-show",
+      "homietv": 1,
+      "ysflix": 0
+    }
+  ],
+  "next": false,
+  "message": "Homepage Trending Movies"
+}

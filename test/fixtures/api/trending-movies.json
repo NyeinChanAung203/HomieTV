@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 27140,
+      "title": "Avengers: Doomsday",
+      "slug": "avengers-doomsday-3gzp56ur",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/posters/2026-12-17/22-08-58-rN2v2L3Bpvp8naZV3PtTtYnS4PF.webp",
+      "rating": "6.8",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 1,
+          "tmdb_genre_id": 28,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "tmdb_genre_id": 12,
+          "name": "Adventure"
+        },
+        {
+          "id": 15,
+          "tmdb_genre_id": 878,
+          "name": "Science Fiction"
+        }
+      ],
+      "type": "movie",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 27148,
+      "title": "Ray Gunn",
+      "slug": "ray-gunn-xvgykqtr",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/movies/2026-12-18/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "rating": "8.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 3,
+          "tmdb_genre_id": 16,
+          "name": "Animation"
+        },
+        {
+          "id": 5,
+          "tmdb_genre_id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 13,
+          "tmdb_genre_id": 9648,
+          "name": "Mystery"
+        },
+        {
+          "id": 15,
+          "tmdb_genre_id": 878,
+          "name": "Science Fiction"
+        }
+      ],
+      "type": "movie",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 27147,
+      "title": "Pewaris Susuk",
+      "slug": "pewaris-susuk-de8deztf",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/movies/2026-12-18/gVj3mOzD14No9JAdimnjcwDYc7i.jpg",
+      "rating": "8.2",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 11,
+          "tmdb_genre_id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 17,
+          "tmdb_genre_id": 53,
+          "name": "Thriller"
+        }
+      ],
+      "type": "movie",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 27145,
+      "title": "Sathyavan Savithiri",
+      "slug": "sathyavan-savithiri-ky7hi7zf",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/movies/2026-12-18/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
+      "rating": "8.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 5,
+          "tmdb_genre_id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 7,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        }
+      ],
+      "type": "movie",
+      "homietv": 1,
+      "ysflix": 0
+    },
+    {
+      "id": 27144,
+      "title": "Perumahan Laddaland",
+      "slug": "perumahan-laddaland-vlwqyopt",
+      "year": "2026",
+      "poster": "https://media.homietv.com/file/all-asset-uploads/cm-app-media-two/movies/2026-12-18/uOpQP43xl3BwIqskCCsvtGY4d9c.jpg",
+      "rating": "6.0",
+      "resolution": null,
+      "is_adult": 0,
+      "categories": [
+        {
+          "id": 7,
+          "tmdb_genre_id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 11,
+          "tmdb_genre_id": 27,
+          "name": "Horror"
+        },
+        {
+          "id": 13,
+          "tmdb_genre_id": 9648,
+          "name": "Mystery"
+        }
+      ],
+      "type": "movie",
+      "homietv": 1,
+      "ysflix": 0
+    }
+  ],
+  "next": false,
+  "message": "Homepage Trending Movies"
+}

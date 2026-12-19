@@ -1,0 +1,190 @@
+{
+  "success": true,
+  "data": [
+    {
+      "year": "2026",
+      "tv_shows_count": 692
+    },
+    {
+      "year": "2025-2026",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2025",
+      "tv_shows_count": 542
+    },
+    {
+      "year": "2024-2026",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2024-2025",
+      "tv_shows_count": 2
+    },
+    {
+      "year": "2024",
+      "tv_shows_count": 61
+    },
+    {
+      "year": "2023-2026",
+      "tv_shows_count": 5
+    },
+    {
+      "year": "2023-2025",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2023",
+      "tv_shows_count": 50
+    },
+    {
+      "year": "2022-2025",
+      "tv_shows_count": 2
+    },
+    {
+      "year": "2022",
+      "tv_shows_count": 31
+    },
+    {
+      "year": "2021-2026",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2021-2025",
+      "tv_shows_count": 2
+    },
+    {
+      "year": "2021",
+      "tv_shows_count": 21
+    },
+    {
+      "year": "2020",
+      "tv_shows_count": 21
+    },
+    {
+      "year": "2019",
+      "tv_shows_count": 18
+    },
+    {
+      "year": "2018",
+      "tv_shows_count": 16
+    },
+    {
+      "year": "2017",
+      "tv_shows_count": 16
+    },
+    {
+      "year": "2016-2026",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2016-2025",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2016",
+      "tv_shows_count": 9
+    },
+    {
+      "year": "2015",
+      "tv_shows_count": 10
+    },
+    {
+      "year": "2014",
+      "tv_shows_count": 12
+    },
+    {
+      "year": "2013",
+      "tv_shows_count": 10
+    },
+    {
+      "year": "2012",
+      "tv_shows_count": 3
+    },
+    {
+      "year": "2011 - 2018",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2011 - 2017",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2011",
+      "tv_shows_count": 8
+    },
+    {
+      "year": "2010",
+      "tv_shows_count": 7
+    },
+    {
+      "year": "2009",
+      "tv_shows_count": 5
+    },
+    {
+      "year": "2008",
+      "tv_shows_count": 7
+    },
+    {
+      "year": "2007",
+      "tv_shows_count": 6
+    },
+    {
+      "year": "2006",
+      "tv_shows_count": 4
+    },
+    {
+      "year": "2005-2014",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2005",
+      "tv_shows_count": 6
+    },
+    {
+      "year": "2004",
+      "tv_shows_count": 2
+    },
+    {
+      "year": "2003",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "2002",
+      "tv_shows_count": 2
+    },
+    {
+      "year": "2000",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "1999",
+      "tv_shows_count": 3
+    },
+    {
+      "year": "1998",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "1995",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "1992",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "1988",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "1969",
+      "tv_shows_count": 1
+    },
+    {
+      "year": "(2026)",
+      "tv_shows_count": 1
+    }
+  ],
+  "message": "TV Show Years All"
+}

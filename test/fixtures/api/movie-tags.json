@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 4,
+      "name": "4K",
+      "movies_count": 643
+    },
+    {
+      "id": 2,
+      "name": "Animation",
+      "movies_count": 199
+    },
+    {
+      "id": 8,
+      "name": "Anime",
+      "movies_count": 66
+    },
+    {
+      "id": 3,
+      "name": "Bollywood",
+      "movies_count": 1026
+    },
+    {
+      "id": 12,
+      "name": "C Drama",
+      "movies_count": 38
+    },
+    {
+      "id": 5,
+      "name": "Featured Movies",
+      "movies_count": 767
+    },
+    {
+      "id": 6,
+      "name": "K Drama",
+      "movies_count": 603
+    },
+    {
+      "id": 10,
+      "name": "Reality Show",
+      "movies_count": 13
+    },
+    {
+      "id": 11,
+      "name": "Thai Drama",
+      "movies_count": 179
+    },
+    {
+      "id": 7,
+      "name": "Trending",
+      "movies_count": 1351
+    }
+  ],
+  "message": "Movie Tags All"
+}

@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 4,
+      "name": "4K",
+      "tv_shows_count": 87
+    },
+    {
+      "id": 2,
+      "name": "Animation",
+      "tv_shows_count": 74
+    },
+    {
+      "id": 8,
+      "name": "Anime",
+      "tv_shows_count": 58
+    },
+    {
+      "id": 3,
+      "name": "Bollywood",
+      "tv_shows_count": 64
+    },
+    {
+      "id": 12,
+      "name": "C Drama",
+      "tv_shows_count": 203
+    },
+    {
+      "id": 5,
+      "name": "Featured Movies",
+      "tv_shows_count": 2
+    },
+    {
+      "id": 6,
+      "name": "K Drama",
+      "tv_shows_count": 375
+    },
+    {
+      "id": 10,
+      "name": "Reality Show",
+      "tv_shows_count": 71
+    },
+    {
+      "id": 11,
+      "name": "Thai Drama",
+      "tv_shows_count": 341
+    },
+    {
+      "id": 7,
+      "name": "Trending",
+      "tv_shows_count": 398
+    }
+  ],
+  "message": "TV Show Tags All"
+}
