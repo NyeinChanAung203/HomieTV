@@ -543,14 +543,6 @@ class _CatalogRepository implements MediaRepository {
   }
 
   @override
-  Future<TrendingPage> fetchTrending(MediaType type) async {
-    if (offline || offlineTrending.contains(type)) {
-      throw const ApiFailure(ApiFailureKind.offline);
-    }
-    return TrendingPage(items: trending[type] ?? const [], hasNext: false);
-  }
-
-  @override
   Future<int> fetchTrendingSeriesTagId() async => 7;
 
   @override
