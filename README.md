@@ -94,3 +94,8 @@ flutter build ios --simulator
 ## API and documentation
 
 The app uses the HomieTV API documented in [API.md](API.md). Product and implementation details are available in [HomieTV_Specification.md](HomieTV_Specification.md) and the implementation plans in the repository root.
+
+
+## Download
+
+[Download APK file](https://github.com/NyeinChanAung203/HomieTV/releases/download/v1.0.0/app-arm64-v8a-release.apk)
