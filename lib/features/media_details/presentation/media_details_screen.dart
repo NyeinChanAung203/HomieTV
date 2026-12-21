@@ -131,6 +131,9 @@ class _MediaDetailsScreenState extends ConsumerState<MediaDetailsScreen> {
     if (response?.isLoading == true) {
       return _buildLoading();
     }
+    if (response?.hasError == true) {
+      return _buildError(() => ref.invalidate(request));
+    }
     final rich = response?.value;
     final media = rich?.summary ?? widget.media;
     final watchlist = ref.watch(watchlistProvider);
@@ -210,11 +213,6 @@ class _MediaDetailsScreenState extends ConsumerState<MediaDetailsScreen> {
         const SizedBox(height: 20),
         watchlistAction,
         const SizedBox(height: 24),
-        if (response?.hasError == true)
-          ContentStatus.retry(
-            message: 'Couldn’t load more details.',
-            onRetry: () => ref.invalidate(request),
-          ),
         if (rich?.originalTitle case final title?
             when title.trim().isNotEmpty && title != media.title)
           Text(title, style: text.titleMedium),
@@ -366,6 +364,27 @@ class _MediaDetailsScreenState extends ConsumerState<MediaDetailsScreen> {
               ),
             );
           },
+        ),
+      ),
+    );
+  }
+
+  Widget _buildError(VoidCallback onRetry) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(
+          widget.media.title,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+        ),
+      ),
+      body: SafeArea(
+        top: false,
+        child: Center(
+          child: ContentStatus.retry(
+            message: 'Couldn’t load details.',
+            onRetry: onRetry,
+          ),
         ),
       ),
     );
